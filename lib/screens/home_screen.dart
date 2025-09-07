@@ -80,7 +80,7 @@ class _HomeScreenState extends State<HomeScreen> {
               children: [
                 const SizedBox(height: 25),
                 const Text(
-                  'Weather App',
+                  'WeatherFore',
                   style: TextStyle(
                     fontSize: 32,
                     fontWeight: FontWeight.bold,
